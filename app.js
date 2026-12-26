@@ -33,7 +33,7 @@ disclosure("#menu", "#nav");
 disclosure(".book", "#choices");
 
 const photos = [...document.querySelectorAll(".photos img")];
-const captions = ["Padel · Exempelbild", "Simulatorgolf · Exempelbild", "Bana 5 · Valhall Padel"];
+const captions = ["Bana 5 · Valhall Padel", "Padel · Exempelbild", "Simulatorgolf · Exempelbild"];
 let index = 0;
 function advance(step) {
   index = (index + step + photos.length) % photos.length;
@@ -41,7 +41,7 @@ function advance(step) {
     photo.classList.toggle("active", i === index);
     photo.setAttribute("aria-hidden", String(i !== index));
   });
-  select(".hero").classList.toggle("other", index !== 0);
+  select(".hero").classList.toggle("other", index !== 1);
   select("#caption").textContent = captions[index];
 }
 select(".controls button:first-of-type").addEventListener("click", () => advance(-1));

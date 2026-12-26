@@ -54,7 +54,7 @@ nav a:hover,aside a:hover { text-decoration: underline }
 .photos { z-index: -1; overflow: hidden }
 .photos img { object-fit: cover; opacity: 0; transition: opacity .55s ease-out }
 .photos img.active { opacity: 1 }
-.photos img:nth-child(2) { transform: scaleX(-1); object-position: 50% 34% }
+.photos img[src="golf.webp"] { transform: scaleX(-1); object-position: 50% 34% }
 .photos::after { content: ""; background: linear-gradient(0deg,#030b18a8,transparent 35%),linear-gradient(120deg,#030a1060,transparent 65%) }
 .hero.other .photos::after { background: linear-gradient(0deg,#080b12ba,transparent 45%),linear-gradient(125deg,#060a0ecc,transparent 80%) }
 .title { align-self: start; grid-column: 1/-1 }
@@ -95,7 +95,7 @@ footer a:hover { color: var(--leaf) }
   footer { grid-template-columns: 1fr 1fr }
   .sports { gap: 4vw }
   .hero { height: 53vw; min-height: 440px }
-  .photos img:first-child { object-position: 75% center }
+  .photos img[src="padel.webp"] { object-position: 75% center }
   nav { gap: 16px }
 }
 @media(max-width:850px){
@@ -115,9 +115,9 @@ footer a:hover { color: var(--leaf) }
   .hero { height: clamp(500px,69svh,650px); padding-block: 34px 20px; grid-template-columns: 1fr; grid-template-rows: 1fr auto auto; gap: 26px }
   h1 { font-size: min(13.6vw,4.8rem) }
   .title p { font-size: clamp(.98rem,4.2vw,1.25rem) }
-  .photos img:first-child { object-position: 94% 50%; height: min(74%, 102vw); top: 53%; transform: translateY(-50%); mask-image: linear-gradient(transparent,black 14%,black 85%,transparent) }
+  .photos img[src="padel.webp"] { object-position: 94% 50%; height: min(74%, 102vw); top: 53%; transform: translateY(-50%); mask-image: linear-gradient(transparent,black 14%,black 85%,transparent) }
   .photos { background: #060c0e }
-  .photos img:nth-child(2) { object-position: 24% center; height: 74%; top: 21%; mask-image: linear-gradient(transparent, black 12%,black 84%,transparent) }
+  .photos img[src="golf.webp"] { object-position: 24% center; height: 74%; top: 21%; mask-image: linear-gradient(transparent, black 12%,black 84%,transparent) }
   .photos::after,.hero.other .photos::after { background: linear-gradient(#060a0eaa,transparent 35%,transparent 55%,#040c16cf 82%) }
   .actions { gap: 7vw }
   .line { font-size: min(6.7vw,2rem) }
